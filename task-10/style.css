@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #1e293b; padding: 2rem 1rem; }
+.container { max-width: 760px; margin: 0 auto; background: #ffffff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); }
+h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
+.subtitle { color: #64748b; margin-bottom: 1.5rem; }
+.search-box { display: flex; gap: 0.75rem; margin-bottom: 1.25rem; }
+input { flex: 1; padding: 0.75rem 1rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+input:focus { outline: 2px solid #2563eb; border-color: transparent; }
+button { padding: 0.75rem 1.5rem; background: #2563eb; color: #fff; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+.status { margin-bottom: 1rem; font-weight: 500; color: #475569; }
+.results-list { list-style: none; display: grid; gap: 0.75rem; }
+.university-card { padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.university-card h3 { font-size: 1.05rem; color: #0f172a; }
+.university-card span { font-size: 0.85rem; color: #64748b; display: block; margin-top: 0.2rem; }
+.university-card a { color: #2563eb; text-decoration: none; font-weight: 500; word-break: break-all; }
+.university-card a:hover { text-decoration: underline; }
